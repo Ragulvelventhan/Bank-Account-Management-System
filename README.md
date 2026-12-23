@@ -40,6 +40,6 @@ gcc main.c -o bit_bank
 * Deposit / Withdrawal & Account Update
 
 ## Team Members
-* **Member 1:** [Enter Full Name] – [Roll Number]
-* **Member 2:** [Enter Full Name] – [Roll Number]
-* **Member 3:** [Enter Full Name] – [Roll Number]
+* **Member 1:** [Ragul V] – [7376261Cs332]
+* **Member 2:** [Navarithik C] – [7376261CS301]
+* **Member 3:** [Raghu Ram S] – [7376261CS331]
